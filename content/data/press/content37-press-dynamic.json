@@ -1,0 +1,29 @@
+[
+  {
+    "press_id": "artouch1",
+    "thumbnail": "/content/img/press/artouch1-thumbnail.png",
+    "publisher": "Artouch",
+    "title_zh-TW": "【藝術未來進行式】「不做藝術要幹嘛？」──伊通公園陳慧嶠、毛刺空間張文豪，跨越30年的空間經營對話錄",
+    "title_en": "“WHAT ELSE IS THERE TO DO BESIDES ART?”─IT PARK's Chen Hui Chiao and Glitch's Chang Wen Hao: A Dialogue on 30 Years of Operating a Space",
+    "publishing_date": "2026/1/19",
+    "link": "https://artouch.com/art-in-the-future-progressive/content-199454.html"
+  },
+  {
+    "press_id": "artouch2",
+    "thumbnail": "/content/img/press/artouch2-thumbnail.png",
+    "publisher": "Artouch",
+    "title_zh-TW": "當圖書館不再只是借書：中市圖如何以策展重組知識、閱讀與城市文化的關係",
+    "title_en": "When Libraries are not Just Places to Borrow Books: How Taichung Public Library is using Curation to Redefine Relationship Between Knowledge, Reading, and Urban Culture",
+    "publishing_date": "2026/5/11",
+    "link": "https://artouch.com/art-views/content-206740.html"
+  },
+  {
+    "press_id": "green-ripple-life1",
+    "thumbnail": "/content/img/press/green-ripple-life1-thumbnail.png",
+    "publisher": "草悟系",
+    "title_zh-TW": "夏天來作酷（cool）一點的夢吧 —— 延著柳川探訪兩個藝術空間「窯座」、「毛刺」",
+    "title_en": "",
+    "publishing_date": "2026/7/29",
+    "link": "https://greenripple.com.tw/article/point/20260729/"
+  }
+]

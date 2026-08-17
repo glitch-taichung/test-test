@@ -1,0 +1,17 @@
+[
+  {
+    "tab-title": "毛刺Glitch",
+    "header_img": "content/img/header.jpg",
+    "middle_logo": "src/assets/img/文字b_RGB.svg",
+    "caption": {
+    "caption_zh-TW": "位於台中柳川旁的藝文品牌，長期支持次文化及視覺藝術，不但提供實驗性的展演空間，也規劃多場主題性行動",
+    "caption_en": "An arts and cultural brand based in Taichung, Taiwan, dedicated to supporting subcultures and the visual arts."
+    },
+    "footer-logo": "src/assets/img/Logo+文字_RGB.svg",
+    "address_zh-TW": "台灣 台中市西區柳川東路二段 58 號",
+    "address_en": "No. 58, Sec. 2, Liuchuan E. Rd., West Dist., Taichung City, Taiwan",
+    "copyright": "Copyright © 2026 毛刺Glitch",
+    "instagram": "https://instagram.com/glitch.home",
+    "email": "glitch.taichung@gmail.com"
+  }
+]
